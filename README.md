@@ -14,7 +14,8 @@ REST API сервис для регистрации, авторизации и �
    npm install
 2. Создайте файл .env на основе .env.example и укажите свои данные
 3. Запустите PostgreSQL в Docker:
+    ```bash
     docker compose up -d
 4. Запустите сервер:
+    ```bash
     npm run dev
-    
