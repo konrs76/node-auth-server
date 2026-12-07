@@ -1,9 +1,9 @@
-import {createUser} from "./methods/createUser"
-import {deleteUser} from "./methods/deleteUser"
-import {getAllUsers} from "./methods/getAllUsers"
-import {getUserById} from "./methods/getUserById"
-import {loginUser} from "./methods/loginUser"
-import {updateUser} from "./methods/updateUser"
+import {createUser} from "./methods/createUser.js"
+import {deleteUser} from "./methods/deleteUser.js"
+import {getAllUsers} from "./methods/getAllUsers.js"
+import {getUserById} from "./methods/getUserById.js"
+import {loginUser} from "./AuthController/loginUser.js"
+import {updateUser} from "./methods/updateUser.js"
 
 export class UserController {
   create = createUser;
