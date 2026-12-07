@@ -1,21 +1,15 @@
-import {Router} from 'express';
-import {
-    createUser,
-    getAllUsers,
-    getUserById,
-    updateUser,
-    deleteUser,
-    loginUser,
-} from '../controllers/userController.js';
+import { Router } from 'express';
 import { authMiddleware } from '../middleware/authMiddleware.js';
+import { UserController } from '../controllers/UserController/userController.js';
 
 const router = Router();
+const user = new UserController()
 
-router.post('/', createUser);
-router.post('/login', loginUser);
-router.get('/',getAllUsers);
-router.get('/:id',getUserById);
-router.put('/:id', authMiddleware, updateUser);
-router.delete('/:id', authMiddleware, deleteUser);
+router.post('/', user.create);
+router.post('/login', user.login);
+router.get('/', user.getAllUsers);
+router.get('/:id', user.getUserById);
+router.put('/:id', authMiddleware, user.update);
+router.delete('/:id', authMiddleware, user.delete);
 
 export default router;
