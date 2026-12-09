@@ -1,6 +1,6 @@
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import pool from '../db.js';
+import pool from '../../db.js';
 
 export const loginUser = async (req, res) => {
   try {

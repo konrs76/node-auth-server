@@ -10,7 +10,7 @@ services:
     ports:
       - "5433:5432"
     volumes:
-      - pgdata:/var/lid/postgresql/data
+      - pgdata:/var/lib/postgresql/data
 
 volumes:
   pgdata:
