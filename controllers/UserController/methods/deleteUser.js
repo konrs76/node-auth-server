@@ -3,10 +3,7 @@ import pool from '../../../db.js';
 export const deleteUser = async (req, res) => {
   try {
     const { id } = req.params;
-    if (isNaN(Number(id))) {
-      return res.status(400).json({ message: "Некорректный ID пользователя" });
-    }
-
+   
     const result = await pool.query(
       'DELETE FROM users WHERE id = $1 RETURNING id, username',
       [id]
