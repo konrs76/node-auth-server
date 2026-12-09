@@ -16,6 +16,6 @@ export const authMiddleware = (req, res, next) => {
         next();
     } catch (e) {
         console.log('Точная причина ошибки JWT:', e.message);
-        return res.status(403).json({message: 'Недельствительный или просроченнй токен'}); 
+        return res.status(403).json({message: 'Недействительный или просроченнй токен'}); 
     }
 };
